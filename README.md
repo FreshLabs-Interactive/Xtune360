@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="aurora/banner.png" alt="Xtune360" width="630">
+  <img src="Aurora/banner.png" alt="Xtune360" width="630">
 </p>
 
 <p align="center">
@@ -267,7 +267,7 @@ Less common options (colour fixes for unusual games, anti-flicker timing, troubl
 Xtune360 comes with its own artwork for Aurora in [`aurora/`](aurora): a cover (900×600), background (1280×720), banner (420×96) and icon (64×64).
 
 <p align="center">
-  <img src="aurora/cover.png" alt="Xtune360 cover art" width="600">
+  <img src="Aurora/cover.png" alt="Xtune360 cover art" width="600">
 </p>
 
 The easiest way to add it is [Aurora Asset Editor](https://github.com/XboxUnity/AuroraAssetEditor) on your PC:
