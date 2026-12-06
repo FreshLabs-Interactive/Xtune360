@@ -1,0 +1,8 @@
+{
+  "icon": "Aurora/icon.png",
+  "banner": "Aurora/banner.png",
+  "screenshots": ["docs/app_now_playing.png", "docs/app_settings.png"],
+  "requirements": ["RGH / JTAG or BadUpdate", "Dashlaunch", "Aurora, or FreeStyle Dash"],
+  "featured": true,
+  "download": ".zip"
+}
