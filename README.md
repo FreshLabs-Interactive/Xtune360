@@ -1,3 +1,8 @@
+FOR THOSE OF YOU HAVING ISSUES: 
+Turn on the log: under [Advanced] in config.ini, set DebugLogFile = Hdd:\Xtune360\log.txt. 
+Reboot, reproduce the problem, and attach log.txt to a GitHub issue. 
+To narrow it down you can also set PluginAudio = 0 (no music) or OverlayHook = 0 (no dock) and reboot.
+
 <p align="center">
   <img src="Aurora/banner.png" alt="Xtune360" width="630">
 </p>
