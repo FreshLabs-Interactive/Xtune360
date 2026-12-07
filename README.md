@@ -1,4 +1,8 @@
 FOR THOSE OF YOU HAVING ISSUES: 
+There's an option in the settings tab to turn on the Troubleshooting log file. 
+Turn that on, wait 1 minute, and grab the log.txt file from Hdd:\Xtune360\log.txt 
+and upload it to [GitHub issue](../../issues) with a brief description of your problem.
+IF YOU CANNOT BOOT XBOX AT ALL:
 Turn on the log: under [Advanced] in config.ini, set DebugLogFile = Hdd:\Xtune360\log.txt. 
 Reboot, reproduce the problem, and attach log.txt to a GitHub issue. 
 To narrow it down you can also set PluginAudio = 0 (no music) or OverlayHook = 0 (no dock) and reboot.
